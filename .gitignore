@@ -30,3 +30,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+.next-old-validation/
+.next-pre-final-validation/
+.next-server-final.log
+test-results/
